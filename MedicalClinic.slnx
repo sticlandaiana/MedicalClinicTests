@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../MedicalClinic.Tests_export/MedicalClinic.Tests.csproj" />
+  <Project Path="MedicalClinic.csproj" />
+</Solution>
